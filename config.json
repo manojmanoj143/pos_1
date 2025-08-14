@@ -1,0 +1,5 @@
+{
+    "mode": "server",
+    "mongo_uri": "mongodb://localhost:27017/",
+    "server_ip": "127.0.0.1"
+}
